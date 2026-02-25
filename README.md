@@ -1,46 +1,31 @@
 # 🍱 LunchBox POS System
 
-Java Swing POS system for a lunchbox shop.
+A Java Swing desktop POS system for restaurant management.
 
-## 📌 Project Overview
-
-This project is a desktop POS (Point of Sale) system developed using:
-
-- Java
-- Swing (GUI)
+## 🛠 Tech Stack
+- Java 11
+- Swing
 - JDBC
 - MySQL
+- Apache POI (Excel Export)
+
+## 📦 Features
+- Add / Remove Cart Items
+- Real-time Total Calculation
+- Order Submission
+- Daily Sales Report
+- Excel Export
 - MVC Architecture
 
-It supports order management, daily sales report, and Excel export.
+## 🗄 Database Design
+Tables:
+- product
+- orders
+- order_item
 
----
+## 🚀 How to Run
+1. Clone the repository
+2. Setup MySQL database
+3. Update DB connection in `DBUtil`
+4. Run `MainFrame.java`
 
-## 🛒 Features
-
-### 1️⃣ Order System
-- Select product
-- Add to cart
-- Delete item
-- Real-time total calculation
-- Submit order
-- Auto update today's sales
-
-### 2️⃣ Order Report
-- Search by date
-- Display order list
-- Show total amount
-- Export to Excel (.xlsx)
-
-### 3️⃣ UI Features
-- CardLayout navigation
-- Sidebar navigation menu
-- Real-time clock
-- Today’s sales display
-- Enterprise color theme (CIS design)
-
----
-
-## 🏗 Architecture
-
-This project follows MVC pattern:
